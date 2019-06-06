@@ -6,3 +6,5 @@ Create accounts at:
 * https://gforge.hl7.org
 
 Link github account to Microsoft internally
+
+Navigate to http://idweb and add yourself to "Open source meetups" DG
